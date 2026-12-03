@@ -31,6 +31,7 @@ Rows are numbered in the order they are recorded. The date is when the mistake w
 | 5 | 2026-11-07 | Wrote the `/a11y-script` skill template with the VoiceOver start shortcut as "VO + Cmd + F5"; the real shortcut is Cmd + F5. Found on 2026-11-21 by the agent running the skill, which used the correct shortcut in `docs/a11y/button.md`. The skill file is not fixed yet. | agent | yes, covered by AGENTS.md "Tools and APIs" (added with entry 3) |
 | 6 | 2026-11-22 | Wrote the States 3 test in `e2e/storybook/button.a11y.spec.ts` to read the computed background once, straight after `mouse.down`. The test fails at random (1 in 15 in a repeat run, on a different variant each time), probably because WebKit sometimes applies the hover style a moment later. Confirmed as a test problem by the repeat run and by checking Safari by hand. Fix: a retrying assertion (`toHaveCSS`), tracked in #31. | e2e | not yet |
 | 7 | 2026-11-22 | Shortened a console command in the manual-pass guidance to `window.addEventListener(...)`. It looked runnable, was pasted as written, and Safari threw SyntaxError. | human | not yet |
+| 8 | 2026-11-17 | Wrote "Half-page spec, at most eight ACs" into issue #6 (Field and TextInput) with no recorded reason. On 2026-11-29 a later session enforced the limit without asking for its reason, and proposed merging two unrelated ACs (AC-5 into AC-1) so that a border check would fit. The author removed the limit from the issue before the merge was applied; the border check became AC-9. | human | yes, AGENTS.md "Issues and specs" |
 
 ## Counts by gate
 
@@ -44,7 +45,7 @@ Rows are numbered in the order they are recorded. The date is when the mistake w
 | e2e | 1 |
 | ci | 0 |
 | agent | 2 |
-| human | 3 |
+| human | 4 |
 
 A rising count on the cheap gates is good news: the mistake was caught before
 it cost anything. A rising count on `human` means a gate is missing.

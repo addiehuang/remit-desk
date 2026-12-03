@@ -27,10 +27,18 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - Interactive behaviour MUST sit on a real interactive element. A `div` or `span` carrying `onClick` is not acceptable.
 - Every component MUST have a spec in `specs/components/` before implementation starts.
 
+## Forms
+
+- Forms MUST show errors only after submit. They MUST NOT validate on blur or on change, and MUST NOT use browser validation such as `required` or `pattern`.
+
 ## Tests
 
 - While `.claude/lock-tests` exists the tests are the fixed answer key. You MUST NOT edit a test file, and you MUST NOT remove the lock. Change the implementation instead.
 - If an acceptance criterion looks wrong, stop and tell the author rather than editing the test.
+
+## Issues and specs
+
+- You MUST NOT add a numeric limit (such as an AC count or a page length) to an issue or spec unless the author asked for it, and you MUST ask the author for the reason before bending content to fit a limit that has none recorded.
 
 ## Tools and APIs
 
