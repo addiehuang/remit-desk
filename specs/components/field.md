@@ -1,6 +1,6 @@
 # Field and TextInput
 
-Status: ready
+Status: implemented
 Owner: addiehuang
 Last updated: 2026-12-01
 Related ADRs: ADR-001; ADR-002 Errors appear only after the form is submitted.
